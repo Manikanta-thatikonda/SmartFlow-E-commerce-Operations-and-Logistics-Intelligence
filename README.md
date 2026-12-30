@@ -1,5 +1,9 @@
 # SmartFlow – E-commerce Operations & Logistics Intelligence
 
+## DataSets link: https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
+
+## Project pitch video(YouTube): https://youtu.be/7tin8QY9JIQ
+
 ## About the Project
 
 SmartFlow is an end-to-end data analytics project focused on understanding e-commerce sales, delivery performance, shipping operations and product profitability.
